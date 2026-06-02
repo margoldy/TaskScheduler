@@ -1,0 +1,23 @@
+# cборка
+build/
+cmake-build-*/
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# логи и временные файлы
+scheduler.log
+tasks.txt
+*.log
+
+# исполняемые файлы
+task_scheduler
+task_scheduler.exe
+*.exe
+
+# метаданные
+.DS_Store
+Thumbs.db
